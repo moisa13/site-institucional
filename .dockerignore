@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.gitignore
+docs/
+.claude/
+.env*
+!.env.example
+*.md
+!README.md
+.vscode
+.idea
+.deploy/
+nginx/
+.github/
+docker-compose.yml
+Dockerfile
